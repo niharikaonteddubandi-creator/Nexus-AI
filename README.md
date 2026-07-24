@@ -1,16 +1,36 @@
-http://localhost:5173/# React + Vite
+# Nexus AI - Local Engineering Assistant
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Nexus AI is a powerful, fully local AI chat application designed specifically for engineering students. It uses WebLLM to run language models directly inside your browser using WebGPU, meaning **everything runs 100% locally on your machine**—no API keys, no subscriptions, and complete privacy!
 
-Currently, two official plugins are available:
+It also includes a local **Retrieval-Augmented Generation (RAG) System** that allows you to upload your PDF textbooks, lecture notes, or lab manuals, and chat directly with them.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- **100% Local Inference:** Models run entirely in your browser using your local GPU hardware.
+- **RAG Knowledge Base:** Upload PDF textbooks and query them instantly.
+- **Beautiful UI:** A premium, modern, glassmorphic design built with Tailwind CSS v4.
+- **Math & Code Rendering:** Fully supports syntax highlighting for code blocks and LaTeX math formulas (via KaTeX).
+- **Chat History:** Seamlessly organizes your chats into tabs and saves them to your browser's local storage.
 
-## React Compiler
+## How to Run the Project Locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
+1. **Node.js**: Make sure you have [Node.js](https://nodejs.org/) installed on your computer (v20.19+ or v22.12+ recommended).
+2. **Modern Browser**: You must use a modern browser that supports **WebGPU** (e.g., Google Chrome or Microsoft Edge).
 
-## Expanding the Oxlint configuration
+### Installation & Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+1. **Open your terminal** and navigate to the project folder.
+2. **Install all dependencies** by running:
+   ```bash
+   npm install
+   ```
+3. **Start the development server** by running:
+   ```bash
+   npm run dev
+   ```
+4. **Open your browser** and navigate to the URL provided in the terminal (usually `http://localhost:5173`).
+
+### First Time Setup
+The first time you load the web app, it will download the AI model directly from Hugging Face into your browser's cache (IndexedDB). Depending on your internet speed, this might take a few minutes. 
+
+Once downloaded, the model stays permanently cached on your hard drive. The next time you refresh the page or restart your computer, it will load instantly in a few seconds without using the internet!
